@@ -2,6 +2,8 @@
 
 Dataset-backed food discovery and ordering demo with FastAPI, MongoDB, MCP tools, Ollama local LLM, a simple browser search UI, and dataset intent checks.
 
+Live link:https://twiggy-genie-api-ui.onrender.com/ui
+
 ## Included features
 - 120 restaurant / 3,000 dish dataset and 40 sample intents
 - Search restaurants by name/city/cuisine; menu lookup by stable ID

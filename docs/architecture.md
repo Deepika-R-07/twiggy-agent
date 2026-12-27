@@ -1,0 +1,1 @@
+User → Ollama agent → MCP streamable HTTP server (8001) → FastAPI REST API (8000) → MongoDB. Backend owns data filtering, auth, cart totals, budget checks, expiring preview confirmation, order tracking and cancellation.

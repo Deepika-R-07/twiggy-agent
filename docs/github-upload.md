@@ -1,0 +1,1 @@
+Run in project root: `git init`, `git add .`, `git status` (ensure .env is not staged), `git commit -m "Initial Twiggy Genie project"`, `git branch -M main`, `git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git`, `git push -u origin main`. Create the repository on GitHub first and replace URL.
